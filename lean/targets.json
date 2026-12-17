@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-005436-B4B2-ProgressionFreeReciprocalSupremumOutgrowsLogVanDerWaerden",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "2a28d0d08a40940b03e8adcbedaecc68d84d1da1fa1276e8c716787ea7f9e4bf",
+      "source": {
+        "revision": "5a074e805a231181d2236ccd1c07df991f035a2c",
+        "path": "README.md",
+        "sha256": "1080ee56f379477d4286d9b18d2bd206562529b2ac7cd574f4ed589085a4f629",
+        "authors": [
+          "Paul Erdős",
+          "Ronald L. Graham"
+        ],
+        "locator": "Section 2, printed pp. 326–328 (PDF pp. 2–4). The ratio limit is the display after “or even” on p. 328.",
+        "prior_credit": "Erdős and Graham posed the ratio question. On page 328 they record the elementary lower bound of one half for the ratio and credit Joseph L. Gerver with an asymptotic lower bound for the reciprocal sum supremum."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each integer $k\\ge 3$, let $f(k)$ be the supremum of $\\sum_{n\\in A} 1/n$ over all sets $A$ of positive integers containing no nonconstant $k$-term arithmetic progression. Does\n$$\\lim_{k\\to\\infty}\\frac{f(k)}{\\log W(k)}=+\\infty$$\nhold? Equivalently, for every real $M>0$, is there an integer $K\\ge 3$ such that $f(k)>M\\log W(k)$ for every integer $k\\ge K$?",
+          "title": "Does the reciprocal sum supremum for progression-free sets outgrow the logarithm of the van der Waerden number?",
+          "value": "This asks whether forbidding a longer arithmetic progression lets the largest reciprocal sums exceed every constant multiple of the logarithm of the corresponding two-color Ramsey threshold."
+        },
+        "zh": {
+          "statement": "对每个整数 $k\\ge 3$，令 $f(k)$ 为 $\\sum_{n\\in A} 1/n$ 的上确界，其中 $A$ 遍历所有不含非恒定 $k$ 项等差数列的正整数集合。下列极限是否成立？\n$$\\lim_{k\\to\\infty}\\frac{f(k)}{\\log W(k)}=+\\infty$$\n等价地，是否对每个实数 $M>0$，都存在整数 $K\\ge 3$，使每个整数 $k\\ge K$ 都满足 $f(k)>M\\log W(k)$？",
+          "title": "无指定长度等差数列的集合的倒数和上确界是否远超范德瓦尔登数的对数？",
+          "value": "这个问题比较两个由等差数列长度决定的量，询问无相应长度等差数列的集合的倒数和上确界，是否最终超过二色范德瓦尔登数的对数的任意正常数倍。"
+        }
+      }
+    }
+  }
 }
